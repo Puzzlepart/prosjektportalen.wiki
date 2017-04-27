@@ -13,12 +13,13 @@ Install.ps1 [-Url <String>]
 ## Parameters
 Parameter|Type|Required|Description
 ---------|----|--------|-----------
-|Name|String|True|Specify the name of the new content type|
-|ContentTypeId|String|False|If specified, in the format of 0x0100233af432334r434343f32f3, will create a content type with the specific ID|
-|Description|String|False|Specifies the description of the new content type|
-|Group|String|False|Specifies the group of the new content type|
-|ParentContentType|ContentType|False|Specifies the parent of the new content type|
-|Web|WebPipeBind|False|The web to apply the command to. Omit this parameter to use the current web.|
+|Url|String|True|URL for the root site.|
+|AssetsUrl|String|False|URL for assets. Defaults to Url.|
+|DataSourceSiteUrl|String|False|URL for data source. Defaults to Url.|
+|GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
+|SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc).|
+|SkipDefaultConfig|switch|False|Skip deployment of default configuration items.|
+|Environment|string|False|SharePoint environment. SharePoint2013 or SharePointOnline.|
 ## Examples
 
 ### Example 1
@@ -26,3 +27,6 @@ Parameter|Type|Required|Description
 PS:> Add-PnPContentType -Name "Project Document" -Description "Use for Contoso projects" -Group "Contoso Content Types" -ParentContentType $ct
 ```
 This will add a new content type based on the parent content type stored in the $ct variable.
+
+# Manual configuration
+To do
