@@ -1,4 +1,5 @@
 # Installation using the installation script
+Unpackage the installation package. You'll find Install.ps1 in the unpackaged folder.
 
 ## Syntax
 ```powershell
@@ -25,11 +26,22 @@ Parameter|Type|Required|Description
 |Environment|string|False|SharePoint environment. SharePoint2013 or SharePointOnline.|
 ## Examples
 
-### Example 1
+### Example 1 - Installating to SharePoint with default configuration and data
 ```powershell
-PS:> Add-PnPContentType -Name "Project Document" -Description "Use for Contoso projects" -Group "Contoso Content Types" -ParentContentType $ct
+PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Language 1044 -GenericCredential [Credential] -Environment SharePoint2013
 ```
-This will add a new content type based on the parent content type stored in the $ct variable.
+
+### Example 2 - Installating to SharePoint Online with default configuration and data
+```powershell
+PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Language 1044 -GenericCredential [Credential] -Environment SharePointOnline
+```
+
+### Example 3 - Installating to SharePoint without default configuration and data
+```powershell
+PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Language 1044 -GenericCredential [Credential] -Environment SharePointOnline -SkipData -SkipDefaultConfig
+```
 
 # Manual configuration
-To do
+## SharePoint Online
+
+## SharePoint 2013
