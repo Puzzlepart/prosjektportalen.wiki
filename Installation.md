@@ -1,5 +1,12 @@
 # Installation using the installation script
-Unpackage the installation package. You'll find Install.ps1 in the unpackaged folder.
+Unpackage the installation package. 
+
+In the installation package you'll find:
+* Install.ps1
+* SearchConfiguration_tenant.xml
+* SetupSearchSchemaOnPrem.ps1
+
+# Install.ps1
 
 ## Syntax
 ```powershell
@@ -42,6 +49,10 @@ PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Languag
 ```
 
 # Manual configuration
+Some search settings needs to be manually set up at Web Application or Tenant level.
+
 ## SharePoint Online
+Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
 ## SharePoint 2013
+Run the script `SetupSearchSchemaOnPrem.ps1`
