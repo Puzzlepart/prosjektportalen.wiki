@@ -3,11 +3,13 @@
 ## Syntax
 ```powershell
 Install.ps1 [-Url <String>]
-                   [-ContentTypeId <String>]
-                   [-Description <String>]
-                   [-Group <String>]
-                   [-ParentContentType <ContentType>]
-                   [-Web <WebPipeBind>]
+            [-AssetsUrl <String>]
+            [-DataSourceSiteUrl <String>]
+            [-Language <int>]
+            [-GenericCredential <String>]
+            [-SkipData <switch>]
+            [-SkipDefaultConfig <switch>]
+            [-Environment <String>]
 ```
 
 ## Parameters
@@ -16,6 +18,7 @@ Parameter|Type|Required|Description
 |Url|String|True|URL for the root site.|
 |AssetsUrl|String|False|URL for assets. Defaults to Url.|
 |DataSourceSiteUrl|String|False|URL for data source. Defaults to Url.|
+|Language|int|False|Language.|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc).|
 |SkipDefaultConfig|switch|False|Skip deployment of default configuration items.|
