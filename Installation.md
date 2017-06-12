@@ -7,6 +7,8 @@ In the installation package you'll find:
 * SetupSearchSchemaOnPrem.ps1
 * Additional installation files
 
+[Read this before installing!](https://github.com/Puzzlepart/prosjektportalen/wiki/Read-before-installing)
+
 # Install.ps1
 
 ## Syntax
