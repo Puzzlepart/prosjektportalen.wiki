@@ -31,9 +31,9 @@ Install.ps1 [-Url <String>]
 Parameter|Type|Required|Description
 ---------|----|--------|-----------
 |Url|String|True|URL for the root site.|
-|AssetsUrl|String|False|URL for assets. Defaults to Url.|
-|DataSourceSiteUrl|String|False|URL for data source. Defaults to Url.|
-|Language|int|False|Language (e.g. 1044 or 1033).|
+|AssetsUrl|String|False|URL for assets if you want to maintain assets in a separate site collection. Defaults to Url.|
+|DataSourceSiteUrl|String|False|URL for data source if you want to maintain data sources in a separate site collection. Defaults to Url.|
+|Language|int|False|Language (e.g. 1044 or 1033). Defaults to 1044, which is the only supported language at the moment.|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc). Needed for upgrade scenarios. |
 |SkipDefaultConfig|switch|False|Skip deployment of default configuration items. Needed for upgrade scenarios. |
