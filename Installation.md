@@ -19,7 +19,10 @@ Install.ps1 [-Url <String>]
             [-SkipData <switch>]
             [-SkipDefaultConfig <switch>]
             [-SkipTaxonomy <switch>]
+            [-SkipLoadingBundle <switch>]
+            [-UseWebLogin <switch>]
             [-Environment <String>]
+            [-ExtensionFolder <String>]
 ```
 
 ## Parameters
@@ -30,10 +33,13 @@ Parameter|Type|Required|Description
 |DataSourceSiteUrl|String|False|URL for data source. Defaults to Url.|
 |Language|int|False|Language (e.g. 1044 or 1033).|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
-|SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc).|
-|SkipDefaultConfig|switch|False|Skip deployment of default configuration items.|
+|SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc). Needed for upgrade scenarios. |
+|SkipDefaultConfig|switch|False|Skip deployment of default configuration items. Needed for upgrade scenarios. |
 |SkipTaxonomy|switch|False|Skip deployment of taxonomy (in case you already have them and don't want to modify).|
-|Environment|string|False|SharePoint environment. SharePoint2013 or SharePointOnline.|
+|SkipLoadingBundle|switch|False|Do you want to handle PnP libraries and PnP PowerShell without using bundled files? If this switch is used, you need to download and install appropriate release of PnP PowerShell yourself. See https://github.com/SharePoint/PnP-PowerShell/releases|
+|UseWebLogin|switch|False|Use Web Login to connect to SharePoint. Useful for e.g. ADFS environments and forms based login. |
+|Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline.|
+|ExtensionFolder|string|False|Path to the folder with extensions (.pnp files) that will be applied after standard install|
 ## Examples
 
 ### Example 1 - Installing to SharePoint Online with default settings 
@@ -41,14 +47,24 @@ Parameter|Type|Required|Description
 PS:> .\Install.ps1 -Url [URL]
 ```
 
-### Example 2 - Installating to SharePoint Online with default configuration and data
+### Example 2 - Installing to SharePoint Online without default taxonomy, configuration and data (in case of an upgrade)
 ```powershell
-PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Language 1044 -Environment SharePointOnline
+PS:> .\Install.ps1 -Url [URL] -SkipData -SkipDefaultConfig -SkipTaxonomy
+
+```
+### Example 3 - Installating to SharePoint 2016 with default configuration and data
+```powershell
+PS:> .\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016
 ```
 
-### Example 3 - Installating to SharePoint without default configuration and data
+### Example 4 - Installating to SharePoint 2016 with default configuration and data in a forms-based login environment
 ```powershell
-PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL] -DataSourceSiteUrl [URL] -Language 1044 -Environment SharePointOnline -SkipData -SkipDefaultConfig
+PS:> .\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016 -UseWebLogin
+```
+
+### Example 5 - Installating to SharePoint Online where you want assets and list data on a separate site collection
+```powershell
+PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL2] -DataSourceSiteUrl [URL2]
 ```
 
 # Manual configuration after installation
@@ -58,6 +74,22 @@ Some search settings needs to be manually set up at Web Application or Tenant le
 Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
 ## SharePoint 2013
-1. First all data needs to be populated and crawled. 
+1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
 2. Run the script `SetupSearchSchemaOnPrem.ps1`.
+3. Run a new full crawl to pick up the new metadata mappings.
+
+## SharePoint 2016
+1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
+2. Run the script `SetupSearchSchemaOnPrem.ps1` (an issue in SP2016 often causes issues with this, leading to a lot of yellow warnings. If you get this, configure the following mappings manually on the search service application
+
+* Configure crawled property mappings for the managed property "RefinableString50" and add the crawled property "ows_GtProjectOwner" 
+* Configure crawled property mappings for the managed property "RefinableString51" and add the crawled property "ows_GtProjectManager"
+* Configure crawled property mappings for the managed property "RefinableString52" and add the crawled property "ows_GtProjectPhase"
+* Configure crawled property mappings for the managed property "RefinableString53" and add the crawled property "ows_GtProjectServiceArea"
+* Configure crawled property mappings for the managed property "RefinableString54" and add the crawled property "ows_GtProjectType"
+* Configure crawled property mappings for the managed property "RefinableString55" and add the crawled property "ows_GtStatusBudget"
+* Configure crawled property mappings for the managed property "RefinableString56" and add the crawled property "ows_GtStatusRisk"
+* Configure crawled property mappings for the managed property "RefinableString57" and add the crawled property "ows_GtStatusTime" 
+* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID" 
+
 3. Run a new full crawl to pick up the new metadata mappings.
