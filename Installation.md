@@ -40,8 +40,9 @@ Parameter|Type|Required|Description
 |SkipTaxonomy|switch|False|Skip deployment of taxonomy (in case you already have them and don't want to modify).|
 |SkipLoadingBundle|switch|False|Do you want to handle PnP libraries and PnP PowerShell without using bundled files? If this switch is used, you need to download and install appropriate release of PnP PowerShell yourself. See https://github.com/SharePoint/PnP-PowerShell/releases|
 |UseWebLogin|switch|False|Use Web Login to connect to SharePoint. Useful for e.g. ADFS environments and forms based login. |
-|Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline.|
-|ExtensionFolder|string|False|Path to the folder with extensions (.pnp files) that will be applied after standard install|
+|Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
+|ExtensionFolder|string|False|Path to the folder with extensions (.pnp files) that will be applied after standard installation|
+
 ## Examples
 
 ### Example 1 - Installing to SharePoint Online with default settings 
