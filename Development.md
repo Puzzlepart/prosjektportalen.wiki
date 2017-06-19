@@ -1,5 +1,7 @@
 # Development
-## Prerequisites
+## Build
+This project is built using `npm` and `gulp`. Before you start make sure you have the latest version of npm. This project has been tested with npm 3.10.10 and newer. The quickest way to install or update npm is to install [node.js](https://nodejs.org/en/)
+
 In order to build the project, you need to have `gulp` globally available.
 
 You can install gulp globally with `npm`
@@ -7,9 +9,6 @@ You can install gulp globally with `npm`
 ```powershell
 npm install gulp -g
 ```
-
-## Build
-This project is built using `npm` and `gulp`. Before you start make sure you have the latest version of npm. This project has been tested with npm 3.10.10 and newer. The quickest way to install or update npm is to install [node.js](https://nodejs.org/en/)
 
 Once nodejs is installed, open a command prompt in the directory where you have cloned this project, e.g. c:\code\prosjektportalen and execute the following
 
