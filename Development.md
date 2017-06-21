@@ -14,7 +14,9 @@ Once nodejs is installed, open a command prompt in the directory where you have 
 
     npm install
 
-once this has completed, execute the following to build the project (using the default task)
+Now you need to create your own `settings.js` in the folder `.tasks`. Use the `settings.sample.js` as a base.
+
+Once this has completed, execute the following to build the project (using the default task)
 
     gulp 
 
