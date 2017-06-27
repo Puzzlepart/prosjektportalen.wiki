@@ -1,1 +1,1 @@
-TODO
+Run Install.ps1 just like when [installing](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation), but this time use the switches `SkipData` and `SkipDefaultConfig`.
