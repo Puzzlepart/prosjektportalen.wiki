@@ -22,7 +22,6 @@ In the installation package you'll find:
 Install.ps1 [-Url <String>]
             [-AssetsUrl <String>]
             [-DataSourceSiteUrl <String>]
-            [-Language <int>]
             [-GenericCredential <String>]
             [-SkipAssets <switch>]
             [-SkipData <switch>]
@@ -40,7 +39,6 @@ Parameter|Type|Required|Description
 |Url|String|True|URL for the root site.|
 |AssetsUrl|String|False|URL for assets if you want to maintain assets in a separate site collection. Defaults to Url.|
 |DataSourceSiteUrl|String|False|URL for data source if you want to maintain data sources in a separate site collection. Defaults to Url.|
-|Language|int|False|Language (e.g. 1044 or 1033). Defaults to 1044, which is the only supported language at the moment.|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |SkipAssets|switch|False|Skip the deployment of assets (scripts, styling, images). Needed for certain upgrade scenarios where you want multiple site collections to point to the same assets resource, or if you use a CDN outside your environment. |
 |SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc). Needed for upgrade scenarios. |
