@@ -23,10 +23,12 @@ Once this has completed, execute the following to build the project (using the d
 The resulting build can be found under /dist
 
 ## Create a new version
-
-* Update version number in package.json, e.g. to "1.9.9"
-* Tag the branch with the version, e.g. git tag -a v1.9.9 -m "v1.9.9"
-* Push the tags, e.g. git push --tags
+* all development to be done on the dev-branch or feature branches
+* dev-branch: Update version number in package.json, e.g. to "1.9.9" and commit and push
+* create a PR to merge dev-branch into master
+* master-branch: pull to get the latest and 
+* master-branch: tag the branch with the version, e.g. git tag -a v1.9.9 -m "v1.9.9"
+* master-branch: Push the tags, e.g. git push --tags
 
 ## Gulp tasks
 ### @configuration.js
