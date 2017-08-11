@@ -1,5 +1,5 @@
 # Installation using the installation script
-Unpackage the installation zip-package downloaded from releases. 
+Unpackage the installation zip-package downloaded from [releases](https://github.com/Puzzlepart/prosjektportalen/releases). 
 
 In the installation package you'll find:
 * Install.ps1
