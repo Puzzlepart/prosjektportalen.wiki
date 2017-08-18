@@ -5,9 +5,9 @@ NB: Upgrading from a previous version of the project portal is not possible with
 # NB! Change from 2.1.0
 Run `Upgrade.ps1` 
 
-# Install.ps1
+## Upgrade.ps1
 
-## Syntax
+### Syntax
 ```powershell
 Upgrade.ps1 [-Url <String>]
             [-AssetsUrl <String>]
@@ -16,7 +16,7 @@ Upgrade.ps1 [-Url <String>]
             [-Environment <String>]
 ```
 
-## Parameters
+### Parameters
 Parameter|Type|Required|Description
 ---------|----|--------|-----------
 |Url|String|True|URL for the root site.|
