@@ -1,6 +1,7 @@
-NB: Upgrading from a previous version of the project portal is not possible without a manual migration process. See [this article](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-migrate-from-an-older-version-of-PP-(before-2.x.x)-to-version-PP-2.x.x).
-
 To upgrade, simply run `Upgrade.ps1` with arguments as described below. This will upgrade from any previous version to the latest release you downloaded.
+
+_NB: Upgrading from a previous version of the project portal is not possible without a manual migration process. See [this article](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-migrate-from-an-older-version-of-PP-(before-2.x.x)-to-version-PP-2.x.x)._
+
 
 ## Upgrade.ps1
 
