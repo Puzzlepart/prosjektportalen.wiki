@@ -1,8 +1,20 @@
 This is a collection of typical issues one might encounter while trying to install Prosjektportalen.
 
-# You encounter the security warning "Run only scripts that you trust. (...)"
+# You encounter the security warning "Run only scripts that you trust. (...)" #
+
 Full warning: 
 > Run only scripts that you trust. While scripts from the internet can be useful, this script can potentially harm your computer. If you trust this script, use the Unblock-File cmdlet to allow the script to run without this warning message.
 
-Solution: See issue [#112](https://github.com/Puzzlepart/prosjektportalen/issues/112). You have to either unblock the zip file before unzipping, or use 7zip to unzip the file.
+## Solution ##
 
+See issue [#112](https://github.com/Puzzlepart/prosjektportalen/issues/112). You have to either unblock the zip file before unzipping, or use 7zip to unzip the file.
+
+# You get the error "ZoneId not found" when installing to SharePoint 2013 #
+
+We're still investigating why this issue occurs, it's most likely due to a bug in the PnP-Sites-Core project with regards to provisioning files with web parts.
+
+## Temporary solution ##
+
+We've built a version of 2.1.0 of Prosjektportalen without web parts at root level. [Download it here](https://pzlcloud-my.sharepoint.com/personal/tarjeieo_puzzlepart_com/_layouts/15/guestaccess.aspx?docid=01ebf69aa076148118d52ce7f4fc12af1&authkey=AVz-Tkek1w6IjoJr-kQTI44). You should be able to install this version.
+
+NB - manual config: Since this version is without root level web parts, you need to manually edit the root level pages, and add the corresponding web parts. The web parts are all available from the web part gallery in the "Prosjektportalen" group. They should be added as specified in this file (names should roughly correspond): https://github.com/Puzzlepart/prosjektportalen/blob/master/templates/root/Objects/Files.xml
