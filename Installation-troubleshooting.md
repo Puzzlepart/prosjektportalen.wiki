@@ -11,7 +11,9 @@ See issue [#112](https://github.com/Puzzlepart/prosjektportalen/issues/112). You
 
 # You get the error "ZoneId not found" when installing to SharePoint 2013 #
 
-We're still investigating why this issue occurs, it's most likely due to a bug in the PnP-Sites-Core project with regards to provisioning files with web parts.
+[August CU 2017](https://support.microsoft.com/en-us/help/4011076/august-8-2017-cumulative-update-for-sharepoint-server-2013-kb4011076) for SharePoint 2013 is verified to work, and does not have this issue when installing with the bundled "SharePoint Patterns and Practices PowerShell Cmdlets for SharePoint 2013" from [April 2017](https://www.powershellgallery.com/packages/SharePointPnPPowerShell2013/2.14.1704.0) or newer.
+
+If you cannot patch SharePoint 2013 to the most recent version see the work-around below.
 
 ## Temporary solution ##
 
