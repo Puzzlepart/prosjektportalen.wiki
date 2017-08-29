@@ -84,8 +84,9 @@ Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
 ## SharePoint 2013
 1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
-2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName is the name of the Search Service Application is not called "Search Service Application".
-3. Run a new full crawl to pick up the new metadata mappings.
+2. Run a full crawl
+3. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName is the name of the Search Service Application is not called "Search Service Application".
+4. Run a new full crawl to pick up the new metadata mappings.
 
 ## SharePoint 2016
 1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
