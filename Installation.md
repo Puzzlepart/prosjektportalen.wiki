@@ -83,14 +83,15 @@ Some search settings needs to be manually set up at Search Service Application o
 Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
 ## SharePoint 2013
-1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
-2. Run a full crawl
-3. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName is the name of the Search Service Application is not called "Search Service Application".
-4. Run a new full crawl to pick up the new metadata mappings.
+1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled. Therefore, after you've created one project and filled out metadata, as well as one gevinstralisering/benefit-item and one gevinstoppfølging/benefit followup-item, run a full crawl.
+2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application".
+3. Run a new full crawl to pick up the new metadata mappings.
 
 ## SharePoint 2016
-1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled.
-2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName is the name of the Search Service Application is not called "Search Service Application". An issue in SP2016 often causes this script to not work, leading to a lot of yellow warnings. If you get yellow warnings related to properties not being found, configure the following mappings manually on the search service application
+1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled. Therefore, after you've created one project and filled out metadata, as well as one gevinstralisering/benefit-item and one gevinstoppfølging/benefit followup-item, run a full crawl.
+2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application". 
+
+NB: An issue in SP2016 often causes this script to not work, leading to a lot of yellow warnings. If you get yellow warnings related to properties not being found, configure the following mappings manually on the search service application
 
 * Configure crawled property mappings for the managed property "RefinableString50" and add the crawled property "ows_GtProjectOwner" 
 * Configure crawled property mappings for the managed property "RefinableString51" and add the crawled property "ows_GtProjectManager"
