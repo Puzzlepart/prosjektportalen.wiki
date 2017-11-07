@@ -23,3 +23,14 @@ Parameter|Type|Required|Description
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
 
+### Example scenario
+
+* Project portal is previously installed to Office 365 at https://mytenant.sharepoint.com/sites/pp
+* You've downloaded the new release from Releases in this GitHub project
+* You've unzipped the release to C:\temp\prosjektportalen-versionx
+* You've started PowerShell and navigated to C:\temp\prosjektportalen-versionx
+
+You can upgrade the project portal by running the Upgrade.ps1 script the following way:
+```powershell
+.\Upgrade.ps1 -Url https://mytenant.sharepoint.com/sites/pp
+```
