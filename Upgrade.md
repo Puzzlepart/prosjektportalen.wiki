@@ -33,7 +33,9 @@ Parameter|Type|Required|Description
 |CurrentCredentials|switch|False|Use the credentials of the current user to connect to SharePoint. Useful e.g. if you install directly from the server. |
 |Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
 
-### Example scenario
+## Examples
+
+### Example 1 - Upgrading on SharePoint Online with default settings
 
 * Project portal is previously installed to Office 365 at https://mytenant.sharepoint.com/sites/pp
 * You've downloaded the new release from Releases in this GitHub project
@@ -42,5 +44,5 @@ Parameter|Type|Required|Description
 
 You can upgrade the project portal by running the Upgrade.ps1 script the following way:
 ```powershell
-.\Upgrade.ps1 -Url https://mytenant.sharepoint.com/sites/pp
+PS:> .\Upgrade.ps1 -Url https://mytenant.sharepoint.com/sites/pp
 ```
