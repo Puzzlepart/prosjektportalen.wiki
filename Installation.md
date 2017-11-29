@@ -22,15 +22,21 @@ In the installation package you'll find:
 Install.ps1 [-Url <String>]
             [-AssetsUrl <String>]
             [-DataSourceSiteUrl <String>]
-            [-GenericCredential <String>]
             [-SkipAssets <switch>]
             [-SkipData <switch>]
             [-SkipDefaultConfig <switch>]
             [-SkipTaxonomy <switch>]
+            [-SkipThridParty <switch>]
+            [-SkipRootPackage <switch>]
             [-SkipLoadingBundle <switch>]
+            [-GenericCredential <String>]
             [-UseWebLogin <switch>]
+            [-CurrentCredentials <switch>]
+            [-PSCredentials <String>]
             [-Environment <String>]
             [-ExtensionFolder <String>]
+            [-ConfirmExtensions <switch>]
+            [-Logging <String>]
 ```
 
 ## Parameters
