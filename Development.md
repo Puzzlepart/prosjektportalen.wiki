@@ -39,47 +39,82 @@ Environment setting etc. Base it on @settings.sample.js
 
 ### build.js
 #### clean
-Cleans `lib` and `dist`
-#### copy:assets:lib
-Copies compilable assets from `src` to `lib`
-#### copy:assets:dist
+Cleans `lib`, `_templates` and `dist`
+
+#### copyResourcesToLib
+Copies resources from `src` to `lib`
+
+#### copyAssetsToDist
 Copies static assets from `src` to `dist`
-#### build:lib
+
+#### buildLib
 Builds the lib
-#### build:jsonresources
-Converts `.resx` to `.json`
-#### build:theme
-Converts `.spcolor` to `.spcolor.styl`
-#### copy:pnp
-Copies resources needed by PnP
-#### stamp-version
-Stamps version from `package.json`
-#### build:pnp
-Builds PnP files
+
+#### buildJsonResources
+Converts `.resx` to `.json` using gulp-resx2
+
+#### buildTheme
+Converts `.spcolor` to `.spcolor.styl` using gulp-spcolor-stylus
+
+#### copyPnpTemplates
+Copies PnP templates
+
+#### copyPnpRootTemplate
+Copies root PnP template
+
+#### copyResourcesToAssetsTemplate
+Copies root PnP template
+
+#### copyThirdPartyLibsToTemplate
+Copies root PnP template
+
+#### stampVersionToTemplates
+Stamps version from `package.json` to templates
+
+#### stampVersionToDist
+Stamps version from `package.json` to dist
+
+#### buildPnpTemplateFiles
+Builds PnP template files
 
 ### default.js
 #### default
-Runs the following tasks in sequence
-* clean
-* build:theme
-* build:jsonresources
-* build:pnp
-* package
+Runs `release`
+
+### release.js
+#### release
+Runs the following tasks in sequence: `clean`, `buildJsonResources`, `tsLint`, `packageProd`, `buildPnpTemplateFiles`, `copyBuild`, `copyManualConfig`, `copyScripts`, `copyLicense`, `stampVersionToDist`, `zipDist`
 
 ### lint.js
-#### lint:ts
+#### tsLint
 Lints your TypeScript files
 
 ### package.js
-#### package:code
+
+#### packageCode
 Packages your TypeScript using Webpack and Babel
 
-#### package:styles
+#### packageCodeEval
+Packages your TypeScript using Webpack and Babel (eval source-map, tidy bit quicker than watch)
+
+#### packageCodeMinify
+Packages your TypeScript using Webpack and Babel (minified JS bundle, 2-3 min build time)
+
+#### packageStyles
 Packages your .styl files
 
 #### package
-Runs both `package:code` and `package:styles`
+Runs `copyAssetsToDist`, `packageCode` and `packageStyles`
+
+#### packageProd
+Runs `copyAssetsToDist`, `packageCodeMinify` and `packageStyles` (minified JS bundle, 2-3 min build time)
 
 ### watch.js
 #### watch
 Watches your assets files for changes.
+
+#### watchEval
+Watches your assets files for changes (eval source-map, tidy bit quicker than watch)
+
+#### watchProd
+Watches your assets files for changes (minified JS bundle, 2-3 min build time)
