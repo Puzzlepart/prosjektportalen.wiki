@@ -12,7 +12,7 @@ If you still don't find the solution to your problem, you can [search for open a
 
 ### Upgrading ###
 
-We have (a separate page)[./Upgrade] that documents how to upgrade your Project Portal installation to the latest version.
+We have [a separate page](./Upgrade) that documents how to upgrade your Project Portal installation to the latest version.
 
 ## Customizing the Project Portal ##
 
