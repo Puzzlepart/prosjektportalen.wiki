@@ -45,15 +45,20 @@ Parameter|Type|Required|Description
 |Url|String|True|URL for the root site.|
 |AssetsUrl|String|False|URL for assets if you want to maintain assets in a separate site collection. Defaults to Url.|
 |DataSourceSiteUrl|String|False|URL for data source if you want to maintain data sources in a separate site collection. Defaults to Url.|
-|GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |SkipAssets|switch|False|Skip the deployment of assets (scripts, styling, images). Needed for certain upgrade scenarios where you want multiple site collections to point to the same assets resource, or if you use a CDN outside your environment. |
 |SkipData|switch|False|Skip the deployment of default data items (tasks, documents etc). Needed for upgrade scenarios. |
 |SkipDefaultConfig|switch|False|Skip deployment of default configuration items. Needed for upgrade scenarios. |
-|SkipTaxonomy|switch|False|Skip deployment of taxonomy (in case you already have them and don't want to modify).|
+|SkipTaxonomy|switch|False|Skip deployment of taxonomy (in case you already have them and don't want to modify). |
+|SkipRootPackage|switch|False|Skip deployment of root package. |
 |SkipLoadingBundle|switch|False|Do you want to handle PnP libraries and PnP PowerShell without using bundled files? If this switch is used, you need to download and install appropriate release of PnP PowerShell yourself. See https://github.com/SharePoint/PnP-PowerShell/releases|
+|GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |UseWebLogin|switch|False|Use Web Login to connect to SharePoint. Useful for e.g. ADFS environments and forms based login. |
+|CurrentCredentials|switch|False|Use the credentials of the current user to connect to SharePoint. Useful e.g. if you install directly from the server. |
+|PSCredentials|String|False| |
 |Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
-|ExtensionFolder|string|False|Path to the folder with extensions (.pnp files) that will be applied after standard installation|
+|ExtensionFolder|String|False|Path to the folder with extensions (.pnp files) that will be applied after standard installation|
+|ConfirmExtensions|switch|False| |
+|Logging|String|False| |
 
 ## Examples
 

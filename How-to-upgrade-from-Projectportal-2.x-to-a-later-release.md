@@ -25,7 +25,7 @@ Parameter|Type|Required|Description
 |Url|String|True|URL for the root site.|
 |AssetsUrl|String|False|URL for assets if you want to maintain assets in a separate site collection. Defaults to Url.|
 |DataSourceSiteUrl|String|False|URL for data source if you want to maintain data sources in a separate site collection. Defaults to Url.|
-|SkipAssets|switch|False|Skip the deployment of assets (scripts, styling, images). Needed for certain upgrade scenarios where you want multiple site collections to point to the same assets resource, or if you use a CDN outside your environment. |
+|SkipAssets|switch|False|Skip the deployment of assets if already upgraded. Needed for certain upgrade scenarios where you have multiple site collections. |
 |SkipThridParty|switch|False|Skip installing third party scripts. In case you have installed third party scripts previously. |
 |SkipLoadingBundle|switch|False|Do you want to handle PnP libraries and PnP PowerShell without using bundled files? If this switch is used, you need to download and install appropriate release of PnP PowerShell yourself. See https://github.com/SharePoint/PnP-PowerShell/releases|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
