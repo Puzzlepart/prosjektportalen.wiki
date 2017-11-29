@@ -102,9 +102,39 @@ When you're done adding your desired links, save the file with extension `.txt`.
 ### Configure the extension item
 After upload your `.txt` file, it's time to look at the extension item.
 
-Open the edit form of the extension item/file.
+Open the edit form of the extension file.
+
 ![How-to-configure-custom-project-quicklaunch-01.PNG](./How-to-configure-custom-project-quicklaunch-01.PNG)
 
+The edit form should look something like this:
+
+![How-to-configure-custom-project-quicklaunch-02.PNG](./How-to-configure-custom-project-quicklaunch-02.PNG)
+
+1. Rekkefølge
+
+Order of execution. Important in some advanced cases where you have multiple extensions dependent on each other.
 
 
-## Making the extension selectable in the new project form
+2. Aktivert
+
+Is the extension activated, meaning should it be executed when creating new projects.
+
+
+3. Vis i skjema
+
+Should the extension be visible and selectable in the new project form.
+
+
+![How-to-configure-custom-project-quicklaunch-03.PNG](./How-to-configure-custom-project-quicklaunch-03.PNG)
+
+4. Navn
+
+Filename (not important)
+
+5. Tittel
+
+Add a descriptive title
+
+6. Kommentarer
+
+Add comments (optional)
