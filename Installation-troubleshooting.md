@@ -20,3 +20,11 @@ If you cannot patch SharePoint 2013 to the most recent version see the work-arou
 We've built a version of 2.1.0 of Prosjektportalen without web parts at root level. [Download it here](https://pzlcloud-my.sharepoint.com/personal/tarjeieo_puzzlepart_com/_layouts/15/guestaccess.aspx?docid=01ebf69aa076148118d52ce7f4fc12af1&authkey=AVz-Tkek1w6IjoJr-kQTI44). You should be able to install this version.
 
 NB - manual config: Since this version is without root level web parts, you need to manually edit the root level pages, and add the corresponding web parts. The web parts are all available from the web part gallery in the "Prosjektportalen" group. They should be added as specified in this file (names should roughly correspond): https://github.com/Puzzlepart/prosjektportalen/blob/master/templates/root/Objects/Files.xml
+
+# Problems with date fields in SharePoint 2016 using Norwegian language pack #
+
+There is a known bug in SharePoint 2016 Norwegian bokmål language pack. This bug results in that you are not able to set any date fields in the solution.
+
+## Temporary solution ##
+
+You can change the Regional setting for the Site Collection (and subsites) to Norwegian Nynorsk, to get it working. A fix is expected to come from Microsoft in January 2018 CU, this is [discussed](https://social.technet.microsoft.com/Forums/ie/en-US/27135559-2438-440d-8876-beabca019cc8/sharepoint-2016-datepicker-error-on-farm-with-english-setup-and-norwegian-language-pack?forum=SP2016) on Microsoft forums.
