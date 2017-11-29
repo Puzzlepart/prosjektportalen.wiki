@@ -1,1 +1,2 @@
-How to configure
+- How to configure a custom project frontpage
+- How to configure custom project quicklaunch
