@@ -79,7 +79,7 @@ Our webparts. Important to note here is Title, Zone, Order and Contents.
 `Contents` is the XML content of the webpart. We're using `FileSrc` and pointing it to `{wpgallery}/ProjectInfo.webpart`.
 
 
-NOTES:
+**NOTES:**
 1. Token `wpgallery` can be used for web part gallery.
 
 
