@@ -52,7 +52,7 @@ You can use this as starting point:
             "Title": "Endringsanalyse"
           },
           {
-            "Url": "Lists/Gevinstanalyse%20og%20gevinstrealiseringsplan/AllItems.aspx",
+            "Url": "Lists/Gevinstanalyse og gevinstrealiseringsplan/AllItems.aspx",
             "Title": "Gevinstanalyse og gevinstrealiseringsplan"
           },
           {
@@ -82,14 +82,16 @@ As you can see, a navigation link consists of three properties or attributes.
 #### Url
 URL relative to the project web
 
-### Title
+#### Title
 Title of the link
 
-### IgnoreExisting
+#### IgnoreExisting
 If set to `true`, an existing link with the same title will be ignored, and the new Url will be used.
 
-### Children
+#### Children
 A collection of child links
+
+When you're done adding your desired links, save the file with extension `.txt`.
 
 ## Upload the extension file
 ### Find the library
@@ -98,6 +100,10 @@ A collection of child links
 3. This link will take you to the extension library where you can upload your extension file
 
 ### Configure the extension item
+After upload your `.txt` file, it's time to look at the extension item.
+
+Open the edit form of the extension item/file.
+
 
 
 
