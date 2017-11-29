@@ -10,7 +10,12 @@ _NB: Upgrading from a previous version of the project portal is not possible wit
 Upgrade.ps1 [-Url <String>]
             [-AssetsUrl <String>]
             [-DataSourceSiteUrl <String>]
+            [-SkipAssets <switch>]
+            [-SkipThridParty <switch>]
+            [-SkipLoadingBundle <switch>]
             [-GenericCredential <String>]
+            [-UseWebLogin <switch>]
+            [-CurrentCredentials <switch>]
             [-Environment <String>]
 ```
 
@@ -20,7 +25,12 @@ Parameter|Type|Required|Description
 |Url|String|True|URL for the root site.|
 |AssetsUrl|String|False|URL for assets if you want to maintain assets in a separate site collection. Defaults to Url.|
 |DataSourceSiteUrl|String|False|URL for data source if you want to maintain data sources in a separate site collection. Defaults to Url.|
+|SkipAssets|switch|False|Skip the deployment of assets (scripts, styling, images). Needed for certain upgrade scenarios where you want multiple site collections to point to the same assets resource, or if you use a CDN outside your environment. |
+|SkipThridParty|switch|False|Skip installing third party scripts. In case you have installed third party scripts previously. |
+|SkipLoadingBundle|switch|False|Do you want to handle PnP libraries and PnP PowerShell without using bundled files? If this switch is used, you need to download and install appropriate release of PnP PowerShell yourself. See https://github.com/SharePoint/PnP-PowerShell/releases|
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
+|UseWebLogin|switch|False|Use Web Login to connect to SharePoint. Useful for e.g. ADFS environments and forms based login. |
+|CurrentCredentials|switch|False|Use the credentials of the current user to connect to SharePoint. Useful e.g. if you install directly from the server. |
 |Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
 
 ### Example scenario
