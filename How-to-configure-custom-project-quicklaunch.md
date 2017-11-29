@@ -103,7 +103,7 @@ When you're done adding your desired links, save the file with extension `.txt`.
 After upload your `.txt` file, it's time to look at the extension item.
 
 Open the edit form of the extension item/file.
-![How-to-configure-custom-project-quicklaunch-01.PNG](/How-to-configure-custom-project-quicklaunch-01.PNG)
+![How-to-configure-custom-project-quicklaunch-01.PNG](./How-to-configure-custom-project-quicklaunch-01.PNG)
 
 
 
