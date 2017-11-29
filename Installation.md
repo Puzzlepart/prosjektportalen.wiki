@@ -54,11 +54,11 @@ Parameter|Type|Required|Description
 |GenericCredential|String|False|Specify the name of a generic credential if you've set up one.|
 |UseWebLogin|switch|False|Use Web Login to connect to SharePoint. Useful for e.g. ADFS environments and forms based login. |
 |CurrentCredentials|switch|False|Use the credentials of the current user to connect to SharePoint. Useful e.g. if you install directly from the server. |
-|PSCredentials|String|False| |
+|PSCredentials|String|False|Use a named credential in Windows Credential Manager on your local machine. |
 |Environment|string|False|SharePoint environment. SharePointPnPPowerShell2013, SharePointPnPPowerShell2016 or SharePointPnPPowerShellOnline. Defaults to SharePointPnPPowerShellOnline|
 |ExtensionFolder|String|False|Path to the folder with extensions (.pnp files) that will be applied after standard installation|
-|ConfirmExtensions|switch|False| |
-|Logging|String|False| |
+|ConfirmExtensions|switch|False|Get prompted for installation of every extention. |
+|Logging|String|False|Values "file", "host" or "none". Default logging to file, alternative log to console or turn off logging. |
 
 ## Examples
 
