@@ -13,3 +13,7 @@ The installation script will install the Project portal to a site collection you
 
 The site collection needs to be created as a Team Site ("Gruppeområde"). Currently we only support that the site collection is created in Norwegian. For instance, in Office 365 you will typically create the site collection with these settings (you are free to choose your own name and url of course)
 ![New site collection](https://github.com/Puzzlepart/prosjektportalen/blob/master/wiki/new_sitecol.PNG)
+
+### Term Store settings
+
+The term store should use the same language as the Site Collection. If you have a Site Collection created in Norwegian, you should add Norwegian (bokmål) as working language. If your farm or tenant is primerely in Norwegian, you shoud set the default language also to Norwegian (bokmål).
