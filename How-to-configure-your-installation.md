@@ -1,2 +1,3 @@
-- [How to configure a custom project frontpage](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-configure-a-custom-project-frontpage)
-- [How to configure custom project quicklaunch](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-configure-custom-project-quicklaunch)
+- [How to configure a custom project frontpage](./How-to-configure-a-custom-project-frontpage)
+- [How to configure custom project quicklaunch](./How-to-configure-custom-project-quicklaunch)
+- [How to configure list contents](./How-to-configure-list-contents)
