@@ -28,3 +28,11 @@ There is a known bug in SharePoint 2016 Norwegian bokmål language pack. This bu
 ## Temporary solution ##
 
 You can change the Regional setting for the Site Collection (and subsites) to Norwegian Nynorsk, to get it working. A fix is expected to come from Microsoft in January 2018 CU, this is [discussed](https://social.technet.microsoft.com/Forums/ie/en-US/27135559-2438-440d-8876-beabca019cc8/sharepoint-2016-datepicker-error-on-farm-with-english-setup-and-norwegian-language-pack?forum=SP2016) on Microsoft forums.
+
+# Problems with fields displayed on front page using SharePoint Online #
+
+If you don't get the phase, project lead or project owner on the front page when using SharePoint Online.
+
+## Solution ##
+
+You have not imported the Seach configuration as described in the [installation guide](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation#manual-configuration-after-installation), and SharePoint Online.
