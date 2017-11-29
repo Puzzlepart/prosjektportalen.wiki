@@ -35,4 +35,4 @@ If you don't get the phase, project lead or project owner on the front page when
 
 ## Solution ##
 
-You have not imported the Seach configuration as described in the [installation guide](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation#manual-configuration-after-installation), and SharePoint Online.
+You have not imported the Seach configuration as described in the [installation guide](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation#manual-configuration-after-installation), under the section SharePoint Online.
