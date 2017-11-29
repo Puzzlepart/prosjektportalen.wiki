@@ -4,18 +4,18 @@ This wiki is in english, since the Project Portal can be installed in english an
 
 ## Installing the Project Portal ##
 
-The Project Portal can be installed to Office 365, SharePoint 2016 and SharePoint 2013. Before you begin installation, you should [read this before you install](Read-before-installing.md). The [installation procedure and script](Installation.md) is documented thoroughly, and several installation options are available.
+The Project Portal can be installed to Office 365, SharePoint 2016 and SharePoint 2013. Before you begin installation, you should [read this before you install](./Read-before-installing). The [installation procedure and script](./Installation) is documented thoroughly, and several installation options are available.
 
-If you by any chance get any errors during or after installation, you should check out the [Installation troubleshooting](Installation-troubleshooting.md) page where common issues and problems are documented and maintained.
+If you by any chance get any errors during or after installation, you should check out the [Installation troubleshooting](./Installation-troubleshooting) page where common issues and problems are documented and maintained.
 
 If you still don't find the solution to your problem, you can [search for open and closed GitHub issues](https://github.com/Puzzlepart/prosjektportalen/issues?utf8=%E2%9C%93&q=is%3Aissue) and see if you find that the issue is already registered. If you can't find an existing issue, you may [create a GitHub issue](https://github.com/Puzzlepart/prosjektportalen/issues/new).
 
 ## Customizing the Project Portal ##
 
-The Project Portal is built to allow several different variants of customizations while still supporting updates to the core solution. See [Customization options](How-to-configure.md) for detailed on this topic.
+The Project Portal is built to allow several different variants of customizations while still supporting updates to the core solution. See [Customization options](./How-to-configure) for detailed on this topic.
 
 ## Developing for the Project Portal ##
 
 To get started with developing on the Project portal, see [development](Development.md). Any development by contributors outside the core team should be contributed using [Pull Requests](https://help.github.com/articles/creating-a-pull-request/). Only the core team will be able to contribute directly to the project, but the core team should also be using branches and committing directly to master is not permitted.
 
-Do note that if you clone the Project Portal and start to create your own branch of the solution, keeping up to date with later updates to the core package will be much harder. The Project Portal is built to allow several different variants of customizations while still supporting updates to the core solution. See [Customization options](How-to-configure.md).
+Do note that if you clone the Project Portal and start to create your own branch of the solution, keeping up to date with later updates to the core package will be much harder. The Project Portal is built to allow several different variants of customizations while still supporting updates to the core solution. See [Customization options](./How-to-configure).
