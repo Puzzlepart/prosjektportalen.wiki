@@ -1,2 +1,2 @@
-- How to configure a custom project frontpage
-- How to configure custom project quicklaunch
+- [How to configure a custom project frontpage](How-to-configure-a-custom-project-frontpage.md)
+- [How to configure custom project quicklaunch](How-to-configure-custom-project-quicklaunch.md)
