@@ -3,3 +3,4 @@
 - [How to configure list contents](./How-to-configure-list-contents)
 - [How to configure the portfolio](./How-to-configure-the-portfolio)
 - [How to configure the project status page](./How-to-configure-the-project-status-page)
+- [How to configure the phase term set](./How-to-configure-the-phase-term-set)
