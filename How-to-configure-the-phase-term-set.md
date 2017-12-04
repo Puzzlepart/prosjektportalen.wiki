@@ -14,6 +14,13 @@ For the phase we've selected in the image below, _Ingen fase_, we've set `ShowOn
 
 ![How-to-configure-the-phase-term-set-01.PNG](./How-to-configure-the-phase-term-set-01.PNG)
 
+## Configure order
+Select your phase term set and a new tab will be available - _Egendefinert sortering_.
+
+Select _Bruk egendefinert sorteringsrekkefølge_ and you can decide your own order.
+
+![How-to-configure-the-phase-term-set-04.PNG](./How-to-configure-the-phase-term-set-04.PNG)
+
 ## Show/hide phase text
 You might like a more minimalistic phase webpart? It's possible to hide the phase text and only show the shortname (or phase letter).
 
