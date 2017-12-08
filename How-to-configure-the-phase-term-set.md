@@ -46,3 +46,7 @@ The required property for a gate is `PhaseType` that must be set to `Gate`, but 
 See below for an example:
 
 ![How-to-configure-the-phase-term-set-03.PNG](./How-to-configure-the-phase-term-set-03.PNG)
+
+
+## Set a phase to incremental
+To set a phase as incremental/repeatable, set `IsIncremental` to `true`.
