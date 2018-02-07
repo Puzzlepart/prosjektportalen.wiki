@@ -23,12 +23,17 @@ Once this has completed, execute the following to build the project (using the d
 The resulting build can be found under /dist
 
 ## Create a new version
-* all development to be done on the dev-branch or feature branches
-* dev-branch: Update version number in package.json, e.g. to "1.9.9" and commit and push
-* create a PR to merge dev-branch into master
-* master-branch: pull to get the latest and 
-* master-branch: tag the branch with the version, e.g. git tag -a v1.9.9 -m "v1.9.9"
-* master-branch: Push the tags, e.g. git push --tags
+Create a new minor version
+```powershell
+npm version minor
+```
+
+Create a new patch version
+```powershell
+npm version patch
+```
+
+`gulp release` will be run automatically after a `npm version` update through the NPM script `postversion`.
 
 ## Gulp tasks
 ### @configuration.js
