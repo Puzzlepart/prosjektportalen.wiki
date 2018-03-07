@@ -36,3 +36,11 @@ If you don't get the phase, project lead or project owner on the front page when
 ## Solution ##
 
 You have not imported the Seach configuration as described in the [installation guide](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation#manual-configuration-after-installation), under the section SharePoint Online.
+
+# You get the error 'Object reference not set to an instance of an object' when installing #
+
+The error is thrown when running Apply-PnPProvisioningTemplate. The error is thrown immediately (when loading the pnp package). 
+
+## Solution ##
+
+This error can be related to an old instance of PnP PowerShell, if you've installed this tool on your computer. Try upgrading to the latest version from [PnP PowerShell releases](https://github.com/SharePoint/PnP-PowerShell/releases)
