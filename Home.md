@@ -20,7 +20,7 @@ The Project Portal is built to allow several different variants of customization
 
 ## Developing for the Project Portal ##
 
-To get started with developing on the Project portal, see [development](Development.md). Any development by contributors outside the core team should be contributed using [Pull Requests](https://help.github.com/articles/creating-a-pull-request/). Only the core team will be able to contribute directly to the project, but the core team should also be using branches and committing directly to master is not permitted.
+To get started with developing on the Project portal, see [development]./(Development). Any development by contributors outside the core team should be contributed using [Pull Requests](https://help.github.com/articles/creating-a-pull-request/). Only the core team will be able to contribute directly to the project, but the core team should also be using branches and committing directly to master is not permitted.
 
 Do note that if you clone the Project Portal and start to create your own branch of the solution, keeping up to date with later updates to the core package will be much harder. The Project Portal is built to allow several different variants of customizations while still supporting updates to the core solution. See [How to configure your installation](./How-to-configure-your-installation).
 
