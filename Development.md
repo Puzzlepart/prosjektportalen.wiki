@@ -14,7 +14,7 @@ Once nodejs is installed, open a command prompt in the directory where you have 
 
     npm install
 
-Now you need to create your own `settings.js` in the folder `.tasks`. Use the `settings.sample.js` as a base. This file is used with the `gulp watch` task in conjuction with Live Reload. You can leave the values in this file blank.
+Now you need to create your own `@env.js` in the folder `.tasks`. Use the `@env.sample.js` as a base. This file is used with the `gulp watch` task in conjuction with Live Reload. You can leave the values in this file blank.
 
 Once this has completed, execute the following to build the project (using the default task)
 
