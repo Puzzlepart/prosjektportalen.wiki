@@ -22,6 +22,37 @@ Once this has completed, execute the following to build the project (using the d
 
 The resulting build can be found under /dist
 
+## Watch
+`gulp watch` will start listening to changes to `.js` and `.css` files with `default` environment from the the @env.js file under /.tasks.
+
+```javascript
+'use strict';
+module.exports = {
+    default: {
+        siteUrl: "",
+        username: "",
+        password: "",
+    }
+}
+```
+
+You can add as many environments as you want to the @env.js file.
+
+The environment is selected using `--env`.
+
+Example:
+
+`gulp watch --env abc`
+
+### Minified build
+Use `--minify` to minify the `.js` files.
+
+Example:
+
+`gulp watch --env abc --minify`
+
+
+
 ## Create a new version
 Create a new minor version
 ```powershell
@@ -33,93 +64,4 @@ Create a new patch version
 npm version patch
 ```
 
-`gulp release` will be run automatically after a `npm version` update through the NPM script `postversion`.
-
-## Gulp tasks
-### @configuration.js
-Configuration for all gulp tasks.
-
-### @setting.js
-Environment setting etc. Base it on @settings.sample.js
-
-### build.js
-#### clean
-Cleans `lib`, `_templates` and `dist`
-
-#### copyResourcesToLib
-Copies resources from `src` to `lib`
-
-#### copyAssetsToDist
-Copies static assets from `src` to `dist`
-
-#### buildLib
-Builds the lib
-
-#### buildJsonResources
-Converts `.resx` to `.json` using gulp-resx2
-
-#### buildTheme
-Converts `.spcolor` to `.spcolor.styl` using gulp-spcolor-stylus
-
-#### copyPnpTemplates
-Copies PnP templates
-
-#### copyPnpRootTemplate
-Copies root PnP template
-
-#### copyResourcesToAssetsTemplate
-Copies root PnP template
-
-#### copyThirdPartyLibsToTemplate
-Copies root PnP template
-
-#### stampVersionToTemplates
-Stamps version from `package.json` to templates
-
-#### stampVersionToDist
-Stamps version from `package.json` to dist
-
-#### buildPnpTemplateFiles
-Builds PnP template files
-
-### default.js
-#### default
-Runs `release`
-
-### release.js
-#### release
-Runs the following tasks in sequence: `clean`, `buildJsonResources`, `tsLint`, `packageProd`, `buildPnpTemplateFiles`, `copyBuild`, `copyManualConfig`, `copyScripts`, `copyLicense`, `stampVersionToDist`, `zipDist`
-
-### lint.js
-#### tsLint
-Lints your TypeScript files
-
-### package.js
-
-#### packageCode
-Packages your TypeScript using Webpack and Babel
-
-#### packageCodeEval
-Packages your TypeScript using Webpack and Babel (eval source-map, tidy bit quicker than watch)
-
-#### packageCodeMinify
-Packages your TypeScript using Webpack and Babel (minified JS bundle, 2-3 min build time)
-
-#### packageStyles
-Packages your .styl files
-
-#### package
-Runs `copyAssetsToDist`, `packageCode` and `packageStyles`
-
-#### packageProd
-Runs `copyAssetsToDist`, `packageCodeMinify` and `packageStyles` (minified JS bundle, 2-3 min build time)
-
-### watch.js
-#### watch
-Watches your assets files for changes.
-
-#### watchEval
-Watches your assets files for changes (eval source-map, tidy bit quicker than watch)
-
-#### watchProd
-Watches your assets files for changes (minified JS bundle, 2-3 min build time)
+`npm run release` will be run automatically after a `npm version` update through the NPM script `postversion`.
