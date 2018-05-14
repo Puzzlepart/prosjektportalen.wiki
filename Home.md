@@ -1,4 +1,4 @@
-Welcome to the Project Portal wiki!
+# Welcome to the Project Portal wiki #
 
 This wiki is in english, since the Project Portal can be installed in english and is built to support other languages as well.
 
@@ -27,3 +27,9 @@ Do note that if you clone the Project Portal and start to create your own branch
 ## Migrating from the old Project Portal ##
 
 The old Project Portal released in 2014 is not easily upgraded to this version. We have created a [guide for how to upgrade from the old version](./How-to-migrate-from-an-older-version-of-PP-(before-2.x.x)-to-version-PP-2.x.x), which may help you along.
+
+## Troubleshooting ##
+
+If you experience errors during installation, check out the [Installation troubleshooting](./Installation-troubleshooting) page where common issues and problems are documented and maintained.
+
+For other issues, check out our GitHub issues where you can [search for open and closed GitHub issues](https://github.com/Puzzlepart/prosjektportalen/issues?utf8=%E2%9C%93&q=is%3Aissue) and see if you find that the issue is already registered. If you can't find an existing issue, you may [create a GitHub issue](https://github.com/Puzzlepart/prosjektportalen/issues/new).
