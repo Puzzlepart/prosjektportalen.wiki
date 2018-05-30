@@ -20,7 +20,7 @@ Once this has completed, execute the following to build the project (using the d
 
     npm run release 
 
-The resulting build can be found under /dist
+The resulting build can be found under /dist, and a packaged zip under /release.
 
 ## Watch
 `gulp watch` will start listening to changes to `.js` and `.css` files with `default` environment from the the @env.js file under /.tasks.
