@@ -18,7 +18,7 @@ Now you need to create your own `@env.js` in the folder `.tasks`. Use the `@env.
 
 Once this has completed, execute the following to build the project (using the default task)
 
-    gulp 
+    npm run release 
 
 The resulting build can be found under /dist
 
