@@ -1,23 +1,26 @@
 # Installation using the installation script
-Unpackage the installation zip-package downloaded from [releases](https://github.com/Puzzlepart/prosjektportalen/releases). 
+
+Unpackage the installation zip-package downloaded from [releases](https://github.com/Puzzlepart/prosjektportalen/releases).
 
 In the installation package you'll find:
+
 * Install.ps1
 * SearchConfiguration_tenant.xml
 * SetupSearchSchemaOnPrem.ps1
 * Additional installation files
 
-# Before you install
+## Before you install
 
 [Read this before installing!](https://github.com/Puzzlepart/prosjektportalen/wiki/Read-before-installing)
 
-# Troubleshoot installation
+## Troubleshoot installation
 
 [See installation troubleshooting](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation-troubleshooting)
 
-# Install.ps1
+## Install.ps1
 
 ## Syntax
+
 ```powershell
 Install.ps1 [-Url <String>]
             [-AssetsUrl <String>]
@@ -40,6 +43,7 @@ Install.ps1 [-Url <String>]
 ```
 
 ## Parameters
+
 Parameter|Type|Required|Description
 ---------|----|--------|-----------
 |Url|String|True|URL for the root site.|
@@ -62,43 +66,60 @@ Parameter|Type|Required|Description
 
 ## Examples
 
-### Example 1 - Installing to SharePoint Online with default settings 
+### Example 1 - Installing to SharePoint Online with default settings
+
 ```powershell
-PS:> .\Install.ps1 -Url [URL]
+.\Install.ps1 -Url [URL]
 ```
 
 ### Example 2 - Installing to SharePoint Online without default taxonomy, configuration and data (in case of an upgrade)
-```powershell
-PS:> .\Install.ps1 -Url [URL] -SkipData -SkipDefaultConfig -SkipTaxonomy
 
-```
-### Example 3 - Installating to SharePoint 2016 with default configuration and data
 ```powershell
-PS:> .\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016
+.\Install.ps1 -Url [URL] -SkipData -SkipDefaultConfig -SkipTaxonomy
+```
+
+### Example 3 - Installating to SharePoint 2016 with default configuration and data
+
+```powershell
+.\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016
 ```
 
 ### Example 4 - Installating to SharePoint 2016 with default configuration and data in a forms-based login environment
+
 ```powershell
-PS:> .\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016 -UseWebLogin
+.\Install.ps1 -Url [URL] -Environment SharePointPnPPowerShell2016 -UseWebLogin
 ```
 
 ### Example 5 - Installating to SharePoint Online where you want assets and list data on a separate site collection
+
 ```powershell
-PS:> .\Install.ps1 -Url [URL] -AssetsUrl [URL2] -DataSourceSiteUrl [URL2]
+.\Install.ps1 -Url [URL] -AssetsUrl [URL2] -DataSourceSiteUrl [URL2]
 ```
 
-# Manual configuration after installation
+### Example 6 - Installating to SharePoint Online where you have installed PnP Powershell independently
+
+```powershell
+.\Install.ps1 -Url [URL] -SkipLoadingBundle
+```
+
+## Manual configuration after installation
+
 Some search settings needs to be manually set up at Search Service Application or Tenant level.
 
-## SharePoint Online
+### SharePoint Online
+
 Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
-## SharePoint 2013
+![Import-SearchConfiguration.png](./Import-SearchConfiguration.png)
+
+### SharePoint 2013
+
 1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled. Therefore, after you've created one project and filled out metadata, as well as one gevinstralisering/benefit-item and one gevinstoppfølging/benefit followup-item, run a full crawl.
 2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application".
 3. Run a new full crawl to pick up the new metadata mappings.
 
-## SharePoint 2016
+### SharePoint 2016
+
 1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item and one gevinstoppfølging item needs to be filled out and crawled. Therefore, after you've created one project and filled out metadata, as well as one gevinstralisering/benefit-item and one gevinstoppfølging/benefit followup-item, run a full crawl.
 2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application". 
 
@@ -111,7 +132,15 @@ NB: An issue in SP2016 often causes this script to not work, leading to a lot of
 * Configure crawled property mappings for the managed property "RefinableString54" and add the crawled property "ows_GtProjectType"
 * Configure crawled property mappings for the managed property "RefinableString55" and add the crawled property "ows_GtStatusBudget"
 * Configure crawled property mappings for the managed property "RefinableString56" and add the crawled property "ows_GtStatusRisk"
-* Configure crawled property mappings for the managed property "RefinableString57" and add the crawled property "ows_GtStatusTime" 
-* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID" 
+* Configure crawled property mappings for the managed property "RefinableString57" and add the crawled property "ows_GtStatusTime"
+* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID"
+* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID"
+* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID"
+* Configure crawled property mappings for the managed property "RefinableString58" and add the crawled property "ows_GtGainLookup_ID"
+* Configure crawled property mappings for the managed property "RefinableString70" and add the crawled property  "ows_GtGainsResponsible"
+* Configure crawled property mappings for the managed property "RefinableString71" and add the crawled property  "ows_GtResourceUser"
+* Configure crawled property mappings for the managed property "RefinableString72" and add the crawled property  "ows_GtResourceRole"
+* Configure crawled property mappings for the managed property "RefinableDate05" and add the crawled property  "ows_GtStartDate"
+* Configure crawled property mappings for the managed property "RefinableDate06" and add the crawled property  "ows_GtEndDate"
 
 3. Run a new full crawl to pick up the new metadata mappings.
