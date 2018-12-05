@@ -18,9 +18,9 @@ Now you need to create your own `@env.js` in the folder `.tasks`. Use the `@env.
 
 Once this has completed, execute the following to build the project (using the default task)
 
-    gulp 
+    npm run release 
 
-The resulting build can be found under /dist
+The resulting build can be found under /dist, and a packaged zip under /release.
 
 ## Watch
 `gulp watch` will start listening to changes to `.js` and `.css` files with `default` environment from the the @env.js file under /.tasks.
