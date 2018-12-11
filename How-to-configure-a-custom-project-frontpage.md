@@ -11,6 +11,7 @@ You can use this as starting point:
 This will remove the existing webparts on the project frontpage and add the following:
 1. Prosjektets faser
 2. Om prosjektet
+3. Usikkerhet-list view web part
 
 ```json
 {
@@ -36,6 +37,47 @@ This will remove the existing webparts on the project frontpage and add the foll
                     "Order": 10,
                     "Contents": {
                         "FileSrc": "{wpgallery}/ProjectInfo.webpart"
+                    }
+                },
+                {
+                    "Title": "Usikkerhet",
+                    "Zone": "LeftColumn",
+                    "Order": 2,
+                    "PropertyOverrides": [{
+                            "name": "Title",
+                            "type": "string",
+                            "value": "Usikkerhet"
+                        },
+                        {
+                            "name": "ListUrl",
+                            "type": "string",
+                            "value": "{site}/Lists/Usikkerhet"
+                        },
+                        {
+                            "name": "TitleUrl",
+                            "type": "string",
+                            "value": "{site}/Lists/Usikkerhet"
+                        }
+                    ],
+                    "Contents": {
+                        "FileSrc": "{sitecollection}/Resources/ListViewWebPart.txt"
+                    },
+                    "ListView": {
+                        "List": "Usikkerhet",
+                        "View": {
+                            "Title": "",
+                            "ViewFields": [
+                                "LinkTitle",
+                                "GtRiskFactor",
+                                "GtRiskFactorPostAction",
+                                "GtRiskStatus"
+                            ],
+                            "AdditionalSettings": {
+                                "RowLimit": 10,
+                                "Paged": true,
+                                "ViewQuery": "<OrderBy><FieldRef Name='GtRiskFactor' Ascending='FALSE' /></OrderBy>"
+                            }
+                        }
                     }
                 }
             ]
