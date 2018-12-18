@@ -110,7 +110,7 @@ Some search settings needs to be manually set up at Search Service Application o
 
 Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
 
-![Import-SearchConfiguration.png](./Import-SearchConfiguration.png)
+![Import-SearchConfiguration.PNG](./Import-SearchConfiguration.PNG)
 
 ### SharePoint 2013
 
