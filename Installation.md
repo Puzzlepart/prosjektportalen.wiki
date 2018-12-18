@@ -108,7 +108,7 @@ Some search settings needs to be manually set up at Search Service Application o
 
 ### SharePoint Online
 
-Upload `SearchConfiguration_tenant.xml` in SharePoint Admin.
+Upload `SearchConfiguration_tenant.xml` in SharePoint Admin. The file is located in the .zip file you downloaded from [Prosjektportalen Releases](https://github.com/Puzzlepart/prosjektportalen/releases).
 
 ![Import-SearchConfiguration.PNG](./Import-SearchConfiguration.PNG)
 
