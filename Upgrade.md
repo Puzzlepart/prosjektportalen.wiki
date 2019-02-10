@@ -1,4 +1,4 @@
-This article will guide you through upgrading Prosjektportalen from your current 2.x.x version to the latest version from [releases]((https://github.com/Puzzlepart/prosjektportalen/releases). Note that upgrading from the original version of the project portal (2014 --> 2017) is not possible without a manual migration process. See [this article](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-migrate-from-an-older-version-of-PP-(before-2.x.x)-to-version-PP-2.x.x).
+This article will guide you through upgrading Prosjektportalen from your current 2.x.x version to the latest version from [releases](https://github.com/Puzzlepart/prosjektportalen/releases). Note that upgrading from the original version of the project portal (2014 --> 2017) is not possible without a manual migration process. See [this article](https://github.com/Puzzlepart/prosjektportalen/wiki/How-to-migrate-from-an-older-version-of-PP-(before-2.x.x)-to-version-PP-2.x.x).
 
 ## Upgrading from 2.x.x to the current version
 
