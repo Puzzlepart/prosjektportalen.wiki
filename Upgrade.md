@@ -19,7 +19,7 @@ In version 2.3, we added some search schema configuration changes. Therefore, if
 Finally, another script needs to be run to ensure that all existing sites have the latest features. Navigate to the scripts-folder of the downloaded release and run the script Add-MissingFeaturesToExistingProjects.ps1. You might need to use -UseWebLogin parameter if you're authenticating with MFA. Example:
 
 ```powershell
-PS:> .\Add-MissingFeaturesToExistingProjects.ps1 -Url https://mytenant.sharepoint.com/sites/pp -UseWebLogin
+.\Add-MissingFeaturesToExistingProjects.ps1 -Url https://mytenant.sharepoint.com/sites/pp -UseWebLogin
 ```
 
 The script will iterate over existing sites and add the missing features. You should now be all set and upgraded to the latest version.
@@ -65,5 +65,5 @@ Parameter|Type|Required|Description
 
 You can upgrade the project portal by running the Upgrade.ps1 script the following way:
 ```powershell
-PS:> .\Upgrade.ps1 -Url https://mytenant.sharepoint.com/sites/pp
+.\Upgrade.ps1 -Url https://mytenant.sharepoint.com/sites/pp
 ```
