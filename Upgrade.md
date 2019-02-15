@@ -24,6 +24,14 @@ Finally, another script needs to be run to ensure that all existing sites have t
 
 The script will iterate over existing sites and add the missing features. You should now be all set and upgraded to the latest version.
 
+### Important note
+
+In version 2.4, we changed how project properties are persisted. To automatically upgrade existing projects, the script needs to be run with an additional parameter. This will update existing projects with the the values of the old project properties. The parameter is called PersistProjectProperties. See example:
+
+```powershell
+.\Add-MissingFeaturesToExistingProjects.ps1 -Url https://mytenant.sharepoint.com/sites/pp -UseWebLogin -PersistProjectProperties
+```
+
 ## Upgrade.ps1
 
 ### Syntax
