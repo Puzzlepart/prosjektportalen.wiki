@@ -4,7 +4,11 @@ This article will guide you through upgrading Prosjektportalen from your current
 
 The first thing we need to do is to download the latest version of Prosjektportalen from [releases](https://github.com/Puzzlepart/prosjektportalen/releases).
 
-The main task of every upgrade is to run `Upgrade.ps1` with arguments as described in the Upgrade.ps1 section below. This will upgrade from any previous version to the latest release you downloaded. In most cases this is enough to upgrade Prosjektportalen.
+The main task of every upgrade is to run `Upgrade.ps1` with arguments as described in the Upgrade.ps1 section below. This will upgrade from any previous version to the latest release you downloaded. In most cases this is enough to upgrade Prosjektportalen. Example:
+
+```powershell
+.\Upgrade.ps1 -Url "https://mytenant.sharepoint.com/sites/pp"
+```
 
 ### Patch releases
 
