@@ -1,6 +1,6 @@
 # Installation using the installation script
 
-Unpackage the installation zip-package downloaded from [releases](https://github.com/Puzzlepart/prosjektportalen/releases).
+Unpackage the (latest) installation zip-package downloaded from [releases](https://github.com/Puzzlepart/prosjektportalen/releases). The file is on the format prosjektportalen-2.X.X.56e9650b.zip.
 
 In the installation package you'll find:
 
@@ -16,6 +16,13 @@ In the installation package you'll find:
 ## Troubleshoot installation
 
 [See installation troubleshooting](https://github.com/Puzzlepart/prosjektportalen/wiki/Installation-troubleshooting)
+
+## Installation process
+
+* QA that term store is in applicable language [Read more](https://github.com/Puzzlepart/prosjektportalen/wiki/Read-before-installing)
+* Create site collection [Read more](https://github.com/Puzzlepart/prosjektportalen/wiki/Read-before-installing)
+* Run Install.ps1 with applicable parameters (see below)
+* Configure managed properties in search (see below)
 
 ## Install.ps1
 
