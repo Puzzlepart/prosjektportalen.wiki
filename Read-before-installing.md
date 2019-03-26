@@ -19,6 +19,6 @@ If you have a Site Collection created in Norwegian, you should add Norwegian (bo
 
 We do not currently support using a modern communication site or group site as Prosjektportalen-foundation. We are working on a new version of Prosjektportalen that will use modern experience and group sites, see <https://github.com/Puzzlepart/prosjektportalen365>.
 
-The site collection needs to be created as a classic Team Site ("Gruppeområde (klassisk)"). Create a norwegian site collection if you want Prosjekportalen in norwegian. English is also supported, although less tested and adopted. For instance, in Office 365 you will typically create the site collection with these settings (you are free to choose your own name and url of course).
+The site collection needs to be created as a classic Team Site ("Gruppeområde (klassisk)"). You will have to use the classic admin center in Office 365 to find this option. Create a norwegian site collection if you want Prosjekportalen in norwegian. English is also supported, although less tested and adopted. For instance, in Office 365 you will typically create the site collection with these settings (you are free to choose your own name and url of course).
 
 ![New-site-collection.PNG](./New-site-collection.PNG)
