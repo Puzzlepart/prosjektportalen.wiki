@@ -37,7 +37,7 @@ The following table should be configured in the SharePoint environment where the
 | RefinableString56 | ows_GtStatusRisk| GtStatusRisk|
 | RefinableString57 | ows_GtStatusTime| GtStatusTime |
 | RefinableString58 | ows_GtGainLookup_ID| GtGainLookupId |
-| RefinableString59 | ows_GtMeasureIndicatorLookupId| GtMeasureIndicatorLookupId |
+| RefinableString59 | ows_GtMeasureIndicatorLookup_ID| GtMeasureIndicatorLookupId |
 | RefinableString70 |  ows_GtGainsResponsible| GtGainsResponsible|
 | RefinableString71 |  ows_GtResourceUser|GtResourceUser |
 | RefinableString72 |  ows_GtResourceRole| GtResourceRole|
