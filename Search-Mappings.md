@@ -26,20 +26,20 @@ NB: An issue in SP2016 often causes this script to not work, leading to a lot of
 
 The following table should be configured in the SharePoint environment where the Project Portal has been installed.
 
-| Managed property | Crawled property | Alias |
+| Managed property | Crawled property | Alias | Introduced|
 | --- | --- | --- |
-| RefinableString50 | ows_GtProjectOwner| GtProjectOwner|
-| RefinableString51 | ows_GtProjectManager| GtProjectManager|
-| RefinableString52 | ows_GtProjectPhase| GtProjectPhase|
-| RefinableString53 | ows_GtProjectServiceArea| GtProjectServiceArea|
-| RefinableString54 | ows_GtProjectType| GtProjectType|
-| RefinableString55 | ows_GtStatusBudget| GtStatusBudget|
-| RefinableString56 | ows_GtStatusRisk| GtStatusRisk|
-| RefinableString57 | ows_GtStatusTime| GtStatusTime |
-| RefinableString58 | ows_GtGainLookup_ID| GtGainLookupId |
-| RefinableString59 | ows_GtMeasureIndicatorLookup_ID| GtMeasureIndicatorLookupId |
-| RefinableString70 |  ows_GtGainsResponsible| GtGainsResponsible|
-| RefinableString71 |  ows_GtResourceUser|GtResourceUser |
-| RefinableString72 |  ows_GtResourceRole| GtResourceRole|
-| RefinableDate05 |  ows_GtStartDate| GtStartDate|
-| RefinableDate06 |  ows_GtEndDate| GtEndDate |
+| RefinableString50 | ows_GtProjectOwner| GtProjectOwner| v2.0.0 |
+| RefinableString51 | ows_GtProjectManager| GtProjectManager| v2.0.0 |
+| RefinableString52 | ows_GtProjectPhase| GtProjectPhase| v2.0.0 |
+| RefinableString53 | ows_GtProjectServiceArea| GtProjectServiceArea| v2.0.0 |
+| RefinableString54 | ows_GtProjectType| GtProjectType| v2.0.0 |
+| RefinableString55 | ows_GtStatusBudget| GtStatusBudget| v2.0.0 |
+| RefinableString56 | ows_GtStatusRisk| GtStatusRisk| v2.0.0 |
+| RefinableString57 | ows_GtStatusTime| GtStatusTime | v2.0.0 |
+| RefinableString58 | ows_GtGainLookup_ID| GtGainLookupId | v2.0.0 |
+| RefinableString59 | ows_GtMeasureIndicatorLookup_ID| GtMeasureIndicatorLookupId | v2.5.0 |
+| RefinableString70 |  ows_GtGainsResponsible| GtGainsResponsible| v2.3.0 |
+| RefinableString71 |  ows_GtResourceUser|GtResourceUser | v2.3.0 |
+| RefinableString72 |  ows_GtResourceRole| GtResourceRole| v2.3.0 |
+| RefinableDate05 |  ows_GtStartDate| GtStartDate| v2.3.0 |
+| RefinableDate06 |  ows_GtEndDate| GtEndDate | v2.3.0 |
