@@ -27,7 +27,7 @@ NB: An issue in SP2016 often causes this script to not work, leading to a lot of
 The following table should be configured in the SharePoint environment where the Project Portal has been installed.
 
 | Managed property | Crawled property | Alias | Introduced|
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | RefinableString50 | ows_GtProjectOwner| GtProjectOwner| v2.0.0 |
 | RefinableString51 | ows_GtProjectManager| GtProjectManager| v2.0.0 |
 | RefinableString52 | ows_GtProjectPhase| GtProjectPhase| v2.0.0 |
