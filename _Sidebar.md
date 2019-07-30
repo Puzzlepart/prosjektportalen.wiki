@@ -2,7 +2,7 @@
 
 [Installation](./Installation)
 
-[Search Mappings](./Search-Mappings)
+[Search mappings](./Search-Mappings)
 
 [Upgrade](./Upgrade)
 
