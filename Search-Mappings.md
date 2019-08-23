@@ -16,10 +16,8 @@ Upload `SearchConfiguration_tenant.xml` in SharePoint Admin. The file is located
 
 ## SharePoint 2016
 
-1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item, one måleindikator item and one gevinstoppfølging item needs to be filled out and crawled. After you've done this, start a new full crawl.
-2. Run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application".
-
-NB: An issue in SP2016 often causes this script to not work, leading to a lot of yellow warnings. If you get yellow warnings related to properties not being found, configure the mappings in the table below *manually* on the search service application. All the managed properties in the table below should already be present, and *should be updated, not **created***.
+1. Before this can be configured, a project needs to be created and all metadata properties needs to be filled out and crawled. In addition, one gevinstrealisering item, one måleindikator item and one gevinstoppfølging item needs to be filled out in a project. After you've done this, start a new full crawl.
+2. Configure the mappings in the table below *manually* on the search service application. All the managed properties in the table below should already be present, and *should be updated, not **created***. (Ideally run the script `SetupSearchSchemaOnPrem.ps1`. Use the parameter $SSAName if the name of the Search Service Application is not called "Search Service Application". Note that an issue in SP2016 causes this script to not work, leading to a lot of yellow warnings.)
 3. Run a new full crawl to pick up the new metadata mappings.
 
 ## Project portal search mappings overview
