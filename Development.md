@@ -53,15 +53,32 @@ Example:
 
 
 
-## Create a new version
-Create a new minor version
+## Create a new release
+
+**NB: Make sure you're on the `master` branch**
+
+1. Update version
+
+Update minor version (e.g. `1.x.0`)
 ```powershell
 npm version minor
 ```
 
-Create a new patch version
+Update patch version (e.g. `1.0.x`)
 ```powershell
 npm version patch
 ```
 
-`npm run release` will be run automatically after a `npm version` update through the NPM script `postversion`.
+_`npm run release` will be run automatically after a `npm version` update through the NPM script `postversion`._
+
+2. Run `git push --tags` to update the new tags/versions on the remote.
+3. Create a [new release](https://github.com/Puzzlepart/prosjektportalen/releases/new)
+4. Pick the right tag version (the version you just published to remote)
+
+
+![Development-01.PNG](./Development-01.PNG)
+
+5. In `Release title` write the same as the version/tag name without the `v` (see image above)
+6. Add a description of what's been changed in this release (see [other releases](https://github.com/Puzzlepart/prosjektportalen/releases) for inspiration)
+7. Under `releases` in your Project Portal folder, find the `.zip` file for your version and drop it to the area under `Describe this release`
+8. Publish release!
