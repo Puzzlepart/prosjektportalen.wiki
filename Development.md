@@ -1,5 +1,5 @@
 # Development
-## Build
+## Build ##
 This project is built using `npm` and `gulp`. Before you start make sure you have the latest version of npm. This project has been tested with npm 3.10.10 and newer. The quickest way to install or update npm is to install [node.js](https://nodejs.org/en/)
 
 In order to build the project, you need to have `gulp` globally available.
