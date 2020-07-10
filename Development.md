@@ -33,7 +33,7 @@ Create a `@watch.json` in the **tasks** folder. The **pageUrl** specified here w
 ```json
 'use strict';
 {
-   pageUrl: ""
+   "pageUrl": ""
 }
 ```
 
