@@ -1,5 +1,7 @@
 # Development
+
 ## Build ##
+
 This project is built using `npm` and `gulp`. Before you start make sure you have the latest version of npm. This project has been tested with npm 3.10.10 and newer. The quickest way to install or update npm is to install [node.js](https://nodejs.org/en/)
 
 In order to build the project, you need to have `gulp` globally available.
@@ -23,33 +25,27 @@ Once this has completed, execute the following to build the project (using the d
 The resulting build can be found under /dist, and a packaged zip under /release.
 
 ## Watch
-`gulp watch` will start listening to changes to `.js` and `.css` files with `default` environment from the the @env.js file under /.tasks.
 
-```javascript
+`npm run watch` will start listening to changes to `.ts` files.
+
+Create a `@watch.json` in the **tasks** folder. The **pageUrl** specified here will be opened when running the `watch` script. See `@watch.sample.json`.
+
+```json
 'use strict';
-module.exports = {
-    default: {
-        siteUrl: "",
-        username: "",
-        password: "",
-    }
+{
+   pageUrl: ""
 }
 ```
 
-You can add as many environments as you want to the @env.js file.
 
-The environment is selected using `--env`.
+### Potential issues
 
-Example:
+If you haven´t upgraded the project portal installation for a while, you might have to update the Custom Actions.
 
-`gulp watch --env abc`
-
-### Minified build
-Use `--minify` to minify the `.js` files.
-
-Example:
-
-`gulp watch --env abc --minify`
+```powershell
+Connect-PnPOnline {url}
+Apply-PnPProvisioningTemplate ./templates/root/root.xml -Handlers CustomActions
+```
 
 
 
@@ -60,11 +56,13 @@ Example:
 1. Update version
 
 Update minor version (e.g. `1.x.0`)
+
 ```powershell
 npm version minor
 ```
 
 Update patch version (e.g. `1.0.x`)
+
 ```powershell
 npm version patch
 ```
