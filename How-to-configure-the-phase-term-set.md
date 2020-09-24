@@ -24,10 +24,18 @@ Select _Bruk egendefinert sorteringsrekkefølge_ and you can decide your own ord
 ## Show/hide phase text
 You might like a more minimalistic phase webpart? It's possible to hide the phase text and only show the shortname (or phase letter).
 
-
 ![How-to-configure-the-phase-term-set-02.PNG](./How-to-configure-the-phase-term-set-02.PNG)
 
 Set `ShowPhaseText` to `false` and the phase text will be hidden for that phase.
+
+## Configure subtext for phases
+It's possible to show a subtitle or subtext connected to a phase for the phase webpart.
+
+![How-to-configure-the-phase-term-set-05.PNG](./How-to-configure-the-phase-term-set-05.PNG)
+
+Set `PhaseSubText` to a value and the sub text will be displayed for that phase as shown in the image below.
+
+![How-to-configure-the-phase-term-set-06.PNG](./How-to-configure-the-phase-term-set-06.PNG)
 
 ## Configure phase letter
 As default the phase shortname will be the first letter of the phase.
