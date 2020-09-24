@@ -51,7 +51,7 @@ Apply-PnPProvisioningTemplate ./templates/root/root.xml -Handlers CustomActions
 
 ## Create a new release
 
-**NB: Make sure you're on the `master` branch**
+**NB: Make sure you're on the `master` branch and that dev has been merged through PR**
 
 1. Update version
 
